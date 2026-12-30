@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/patelmai48/Leetcode-_Solutions/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/patelmai48/Leetcode-_Solutions/tree/master/0007-reverse-integer) |
 ## Recursion
 |  |
 | ------- |
